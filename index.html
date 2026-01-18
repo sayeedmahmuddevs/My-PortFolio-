@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer | Sayeed Mahmud</title>
+    <meta name="description" content="Sayeed Mahmud - Computer Engineering graduate from DUET specializing in Web Development, Robotics & Embedded Systems, and Deep Learning.">
+    <meta name="keywords" content="Computer Engineering, Web Development, Robotics, Embedded Systems, Deep Learning, DUET">
+    <meta name="author" content="Sayeed Mahmud">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">
+                <div class="logo-part">SAYEED</div>
+                <div class="logo-part">MAHMUD</div>
+            </div>
+            <div class="preloader-text">FRONTEND DEVELOPER</div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor cursor-outer"></div>
+    <div class="cursor cursor-inner"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">SAYEED<span class="logo-accent">MAHMUD</span></a>
+            <div class="nav-menu">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <button class="nav-theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-background">
+                <div class="hero-grid"></div>
+                <div class="hero-glow"></div>
+                <div class="hero-particle" id="particle1"></div>
+                <div class="hero-particle" id="particle2"></div>
+                <div class="hero-particle" id="particle3"></div>
+            </div>
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span class="title-line">
+                            <span class="title-word">HI, I'M</span>
+                            <span class="title-word name-reveal">SAYEED</span>
+                        </span>
+                        <span class="title-line">
+                            <span class="title-word name-reveal">MAHMUD</span>
+                        </span>
+                    </h1>
+                    <div class="hero-subtitle">
+                        <span class="subtitle-text" id="typing-text"></span>
+                        <span class="typing-cursor">|</span>
+                    </div>
+                    <p class="hero-description">
+                        Crafting digital experiences at the intersection of
+                        <span class="highlight">web Developer</span> ‍and 
+                        <span class="highlight">Frontend Developer</span>
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">
+                            <span>Get In Touch</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#projects" class="btn btn-secondary">
+                            <span>View Projects</span>
+                            <i class="fas fa-code"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-container">
+                        <div class="visual-card">
+                            <div class="visual-content">
+                                <div class="visual-icon">
+                                    <i class="fas fa-terminal"></i>
+                                </div>
+                                <div class="visual-text">
+                                    <span>Web Developer</span>
+                                    <span class="visual-subtext">PHP|REACT|JS|CSS|HTML</span>
+                                </div>
+                            </div>
+                            <div class="visual-glow"><img src="./img/profile pic2.jpg" alt=""></div>
+                        </div>
+                        <div class="visual-orbits">
+                            <div class="orbit orbit-1"></div>
+                            <div class="orbit orbit-2"></div>
+                            <div class="orbit orbit-3"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-scroll">
+                <div class="scroll-indicator">
+                    <span>Scroll</span>
+                    <div class="scroll-line"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="section-background">
+                <div class="section-shape shape-1"></div>
+                <div class="section-shape shape-2"></div>
+            </div>
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">01</span>
+                    <span class="title-text">About Me</span>
+                    <span class="title-line"></span>
+                </h2>
+            </div>
+            <div class="about-container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <p class="text-reveal">
+                            
+                        I'm a frontend <span class="highlight">web development</span>
+                        dedicated to turning ideas into creative solutions. I specialize in creating seamless and intuitive user experiences.
+                
+                        </p>
+                        <p class="text-reveal">
+                            
+                            My approach focuses on creating scalable, high-performing solutions tailored 
+                            to both user needs and business objectives. By prioritizing performance, accessibility, 
+                            and responsiveness, I strive to deliver experiences that not only engage users but also drive tangible results.
+                        </p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <div class="stat-number" data-count="10">0</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" data-count="2">0</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" data-count="5">0</div>
+                            <div class="stat-label">thousand hours+ worked patiently</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="floating-image">
+                        <div class="image-container">
+                            <div class="image-placeholder">
+                                <i class="fas fa-user-astronaut"></i>
+                            </div>
+                            <div class="image-frame"></div>
+                            <div class="image-glow"></div>
+                        </div>
+                        <div class="floating-element element-1">
+                            <i class="fab fa-js-square"></i>
+                        </div>
+                        <div class="floating-element element-2">
+                            <i class="fa-brands fa-react"></i>
+                        </div>
+                        <div class="floating-element element-3">
+                            <i class="fa-brands fa-php"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="section-background">
+                <div class="section-shape shape-3"></div>
+                <div class="section-shape shape-4"></div>
+            </div>
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">02</span>
+                    <span class="title-text">Expertise & Skills</span>
+                    <span class="title-line"></span>
+                </h2>
+            </div>
+            <div class="skills-container">
+                <div class="skills-category">
+                    <h3 class="category-title">Core Competencies</h3>
+                    <div class="skills-grid">
+
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <i class="fa-brands fa-php"></i>
+                            </div>
+                            <div class="skill-content">
+                                <h4 class="skill-title">PHP LARAVEL</h4>
+                                <p class="skill-description">Currently learning PHP LARAVEL to build dynamic and scalable web applications, 
+                                    preparing for future opportunities in backend and full-stack development.</p>
+                                <div class="skill-progress">
+                                    <div class="progress-bar" data-width="20">
+                                        <div class="progress-fill"></div>
+                                    </div>
+                                    <span class="progress-text">20%</span>
+                                </div>
+                            </div>
+                            <div class="skill-glow"></div>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <i class="fa-brands fa-js"></i>
+                            </div>
+                            <div class="skill-content">
+                                <h4 class="skill-title">JAVASCRIPT</h4>
+                                <p class="skill-description">Skilled in building dynamic and interactive web applications with clean and efficient code.
+</p>
+                                <div class="skill-progress">
+                                    <div class="progress-bar" data-width="75">
+                                        <div class="progress-fill"></div>
+                                    </div>
+                                    <span class="progress-text">75%</span>
+                                </div>
+                            </div>
+                            <div class="skill-glow"></div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <i class="fa-brands fa-react"></i>
+                            </div>
+                            <div class="skill-content">
+                                <h4 class="skill-title">REACT.JS</h4>
+                                <p class="skill-description">Skilled in building dynamic and responsive web applications using React, with a focus on reusable components and clean code.
+</p>
+                                <div class="skill-progress">
+                                    <div class="progress-bar" data-width="65">
+                                        <div class="progress-fill"></div>
+                                    </div>
+                                    <span class="progress-text">65%</span>
+                                </div>
+                            </div>
+                            <div class="skill-glow"></div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <img src="./img/tailwindcss-icon.png" alt="">
+                            </div>
+                            <div class="skill-content">
+                                <h4 class="skill-title">TAILWIND CSS</h4>
+                                <p class="skill-description">Skilled in creating responsive and visually appealing web 
+                                    interfaces using Tailwind CSS with utility-first approach for clean and efficient design.
+                                </p>
+                                <div class="skill-progress">
+                                    <div class="progress-bar" data-width="85">
+                                        <div class="progress-fill"></div>
+                                    </div>
+                                    <span class="progress-text">85%</span>
+                                </div>
+                            </div>
+                            <div class="skill-glow"></div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <i class="fa-brands fa-html5"></i>
+                            </div>
+                            <div class="skill-content">
+                                <h4 class="skill-title">HTML</h4>
+                                <p class="skill-description">Skilled in writing semantic, accessible, and well-structured HTML for building clean and maintainable web pages.
+</p>
+                                <div class="skill-progress">
+                                    <div class="progress-bar" data-width="92">
+                                        <div class="progress-fill"></div>
+                                    </div>
+                                    <span class="progress-text">92%</span>
+                                </div>
+                            </div>
+                            <div class="skill-glow"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skills-tools">
+                    <h3 class="category-title">Primary Tools</h3>
+                    <div class="tools-container">
+                        <div class="tool-item">
+                            <div class="tool-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <div class="tool-name">VS Code</div>
+                        </div>
+                        <div class="tool-item">
+                            <div class="tool-icon">
+                                <i class="fab fa-git-alt"></i>
+                            </div>
+                            <div class="tool-name">Git</div>
+                        </div>
+                        <div class="tool-item">
+                            <div class="tool-icon">
+                                <i class="fa-brands fa-github"></i>
+                            </div>
+                            <div class="tool-name">GitHub</div>
+                        </div>
+                
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section">
+            <div class="section-background">
+                <div class="section-shape shape-5"></div>
+            </div>
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">03</span>
+                    <span class="title-text">Education & Journey</span>
+                    <span class="title-line"></span>
+                </h2>
+            </div>
+            <div class="education-container">
+                <div class="timeline">
+                    <div class="timeline-line"></div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2022-2026</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Computer Science & Technology</h3>
+                            <h4 class="timeline-subtitle">Cumilla Polytecnich Institute (CPI)</h4>
+                            <p class="timeline-description">
+                                Completed a diploma in CST, gaining foundational knowledge and practical skills to pursue a career in web development and modern technologies.
+
+                            </p>
+                        </div>
+                        <div class="timeline-dot">
+                            <div class="dot-glow"><img src="./img/profile pic2.jpg" alt=""></div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2025 - Present</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Professional Development</h3>
+                            <h4 class="timeline-subtitle">Continuous Learning & Projects</h4>
+                            <p class="timeline-description">
+                                Advanced studies in deep learning architectures, robotics control systems, 
+                                and modern web development frameworks through self-directed projects and research.
+                            </p>
+                        </div>
+                        <div class="timeline-dot">
+                            <div class="dot-glow"><img src="./img/profile pic2.jpg" alt=""></div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Future</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Vision Forward</h3>
+                            <h4 class="timeline-subtitle">Research & Innovation</h4>
+                            <p class="timeline-description">
+                                Pursuing opportunities in robotics to develop intelligent and responsive 
+                                systems that solve real-world challenges.
+
+                            </p>
+                        </div>
+                        <div class="timeline-dot">
+                            <div class="dot-glow"><img src="./img/profile pic2.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="section-background">
+                <div class="section-shape shape-6"></div>
+            </div>
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">04</span>
+                    <span class="title-text">Projects</span>
+                    <span class="title-line"></span>
+                </h2>
+            </div>
+            <div class="projects-container">
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-number">01</div>
+                        <h3 class="project-title">RESUME ROASTER</h3>
+                        <p class="project-description">
+                            A dynamic web application built with JavaScript, HTML, and CSS, featuring interactive UI elements 
+                            and responsive design for seamless user experience.
+
+                        </p>
+                        <div class="project-tags">
+                            <span class="project-tag">HTML</span>
+                            <span class="project-tag">CSS</span>
+                            <span class="project-tag">JAVASCRIPT</span>
+                        </div>
+                        <a href="#" class="project-link">
+                            <span>View Case Study</span>
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                    <div class="project-visual">
+                        <div class="visual-placeholder">
+                            <img src="./projects/resume.webp" alt="">
+                        </div>
+                        <div class="project-glow"></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-number">02</div>
+                        <h3 class="project-title">electromo-electro</h3>
+                        <p class="project-description">
+                            A modern web application developed using React and Tailwind CSS, 
+                            offering responsive layouts, reusable components, and an intuitive user interface.
+
+                        </p>
+                        <div class="project-tags">
+                            <span class="project-tag">HTML</span>
+                            <span class="project-tag">REACT</span>
+                            <span class="project-tag">TAILWIND</span>
+                        </div>
+                        <a href="#" class="project-link">
+                            <span>View Case Study</span>
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                    <div class="project-visual">
+                        <div class="visual-placeholder">
+                           <img src="./projects/electromo-electro.webp" alt="">
+                        </div>
+                        <div class="project-glow"></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-number">03</div>
+                        <h3 class="project-title">REAL-ESTATE-FET</h3>
+                        <p class="project-description">
+                            A modern web application developed using React and Tailwind CSS, 
+                            offering responsive layouts, reusable components, and an intuitive user interface.
+
+                        </p>
+                        <div class="project-tags">
+                            <span class="project-tag">REACT</span>
+                            <span class="project-tag">JS</span>
+                            <span class="project-tag">TAILWIND</span>
+                        </div>
+                        <a href="#" class="project-link">
+                            <span>View Case Study</span>
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                    <div class="project-visual">
+                        <div class="visual-placeholder">
+                            <img src="./projects/Real_estate_FET-1.webp" alt="">
+                        </div>
+                        <div class="project-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="section-background">
+                <div class="section-shape shape-7"></div>
+                <div class="section-shape shape-8"></div>
+            </div>
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">05</span>
+                    <span class="title-text">Get In Touch</span>
+                    <span class="title-line"></span>
+                </h2>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3 class="contact-heading">Let's Create Something Extraordinary</h3>
+                    <p class="contact-description">
+                        Whether you have a project in mind, want to discuss technology, 
+                        or just want to connect—I'm always open to new opportunities and conversations.
+                    </p>
+                    <div class="contact-details">
+                        <a href="mailto:sayeedmahmud343@gmail.com" class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Email</span>
+                                <span class="contact-value">sayeedmahmud343@gmail.com</span>
+                            </div>
+                        </a>
+                        <a href="tel:01609440278" class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Phone</span>
+                                <span class="contact-value">+880 1609 440278</span>
+                            </div>
+                        </a>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Based In</span>
+                                <span class="contact-value">Dhaka, Bangladesh</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-social">
+                        <a href="https://github.com/sayeedmahmuddevs" target="_blank" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/sayeed-mahmud-devs" target="_blank" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://www.facebook.com/sayeed.mahmud.298421" target="_blank" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://www.instagram.com/sayeed.mahmud.298421/" target="_blank" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required class="form-input">
+                            <label for="name" class="form-label">Your Name</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required class="form-input">
+                            <label for="email" class="form-label">Email Address</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" required class="form-input"></textarea>
+                            <label for="message" class="form-label">Your Message</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-logo">SAYEED<span class="logo-accent">MAHMUD</span></div>
+                <p class="footer-text">Creating the future, one line of code after another.</p>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy; 2025 Sayeed Mahmud. All rights reserved.</p>
+                <a href="#hero" class="footer-back">
+                    <span>Back to top</span>
+                    <i class="fas fa-arrow-up"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sound for interactions (optional) -->
+    <audio id="hoverSound" preload="auto">
+        <source src="assets/sounds/hover.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
